@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Will You Be My Valentine? 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background FX -->
+  <div class="bg">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+
+    <canvas id="hearts"></canvas>
+    <canvas id="confetti"></canvas>
+  </div>
+
+  <!-- ✅ MUSIC -->
+  <audio id="bgMusic" src="song.mp3" preload="auto" loop></audio>
+
+  <!-- ✅ MUSIC BUTTON -->
+  <button class="musicBtn" id="musicBtn" aria-label="Toggle music">
+    🔊 Music: Off
+  </button>
+
+  <!-- Main Card -->
+  <main class="wrap">
+
+    <!-- MAIN SCREEN -->
+    <section class="card" id="card">
+      <div class="badge">
+        <span class="dot"></span>
+        <span class="txt">Valentine Mode</span>
+        <span class="pulse"></span>
+      </div>
+
+      <h1 class="title">
+        Will you be my <span class="grad">Valentine</span>?
+      </h1>
+
+      <p class="subtitle">
+        I made this just for you 💗
+        <span class="hint">Click a button…</span>
+      </p>
+
+      <div class="hero">
+        <div class="ring">
+          <div class="heart"></div>
+          <div class="spark s1"></div>
+          <div class="spark s2"></div>
+          <div class="spark s3"></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn yes" id="yesBtn">
+          <span>Yes 💞</span>
+          <i class="shine"></i>
+        </button>
+
+        <button class="btn no" id="noBtn">
+          <span>No 🙈</span>
+        </button>
+      </div>
+
+      <p class="micro" id="microText">
+        Tip: the “No” button is… kinda shy 😅
+      </p>
+
+      <div class="footer">
+        <span class="chip">✨ Sweet</span>
+        <span class="chip">🎀 Cute</span>
+        <span class="chip">🫶 Honest</span>
+      </div>
+    </section>
+
+    <!-- FINAL SCREEN -->
+    <section class="card final hidden" id="final">
+      <h2 class="finalTitle">YAYYYYY!!! 💖</h2>
+      <p class="finalText">
+        You just made my whole day 🌷 <br/>
+        Happy Valentine’s! 🍫💌
+      </p>
+
+      <div class="finalGift">
+        <div class="giftBox">
+          <div class="lid"></div>
+          <div class="box"></div>
+          <div class="ribbon"></div>
+          <div class="bow"></div>
+        </div>
+      </div>
+
+      <div class="finalActions">
+        <button class="btn secondary" id="replayBtn">Replay ✨</button>
+        <button class="btn secondary" id="downloadBtn">Save a Sweet Message 💾</button>
+      </div>
+
+      <p class="micro small">
+        (Saving makes a cute little text file you can share.)
+      </p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
